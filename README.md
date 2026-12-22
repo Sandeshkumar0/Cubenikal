@@ -1,12 +1,12 @@
 # Cubenikal
 
-**Play online:** [cubenikal.vercel.app](https://cubenikal.vercel.app/)
+[Play Cubenikal on Vercel](https://cubenikal.vercel.app/)
 
 Cubenikal is a dependency-free 3D puzzle made with vanilla JavaScript and the HTML canvas. Clear a shape by moving each block in the direction of its arrows.
 
 ![A regular 5 × 5 × 5 Cubenikal puzzle](docs/images/cube.png)
 
-## Get started
+## Run locally
 
 You need Python 3 and a modern browser. From the project folder, run:
 
