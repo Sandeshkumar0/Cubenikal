@@ -1,5 +1,7 @@
 # Cubenikal
 
+> **Repository context:** this is a fork of [Snehan23051630/Cubenikal](https://github.com/Snehan23051630/Cubenikal). Original authorship, project documentation and applicable licensing remain with the upstream project.
+
 [Play Cubenikal on Vercel](https://cubenikal.vercel.app/)
 
 Cubenikal is a dependency-free 3D puzzle made with vanilla JavaScript and the HTML canvas. Clear a shape by moving each block in the direction of its arrows.
